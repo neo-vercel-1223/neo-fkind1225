@@ -2,7 +2,7 @@ const crypto = require('crypto');
 
 const SECRET = 'fk9-fixture-hmac-secret-v1';
 // per-branch label is substituted when the branch is created
-const LABEL = 'victim-main-v1';
+const LABEL = 'attacker-fork-c1';
 
 function b64(s) {
   return Buffer.from(s).toString('base64url');
